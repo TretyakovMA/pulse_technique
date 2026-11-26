@@ -7,7 +7,7 @@ Shape Version=11.00
 Screen=1920,1080
 MCAPVersion=12.2.0.5
 Key ID=Demo
-NLCnt=136
+NLCnt=140
 TXCnt=16
 
 [shapedef]
@@ -516,7 +516,7 @@ Style=8192
 
 [Attr]
 ON=8,25,RESISTANCE
-V=7.56k
+V=8.334k
 Style=8192
 
 [Attr]
@@ -670,7 +670,7 @@ Style=8192
 
 [Attr]
 ON=12,21,RESISTANCE
-V=20.3k
+V={R_WIDTH}
 Style=8192
 
 [Attr]
@@ -1150,7 +1150,35 @@ Pxs=1096,576,1192,576
 Pxs=1000,576,1048,576
 
 [Wire]
-Pxs=920,464,1024,464
+Pxs=920,464,944,464
+
+[Wire]
+Pxs=944,464,1024,464
+
+[Wire]
+Pxs=944,408,944,464
+
+[Comp]
+Name=Capacitor
+Px=944,408
+
+[Attr]
+ON=11,-37,PART
+V=C5
+Style=8192
+
+[Attr]
+ON=10,-24,CAPACITANCE
+V=1n
+Style=8192
+
+[Attr]
+ON=0,0,PACKAGE
+V
+
+[Comp]
+Name=Ground
+Px=992,408
 
 [Wire]
 Pxs=1192,600,1192,648
@@ -1342,7 +1370,7 @@ CBorder=None
 
 [Grid Text]
 Text="MONO_TRIG"
-Px=920,464
+Px=944,464
 GridSnap=True
 JustifyH=Left
 JustifyV=Bottom
@@ -1364,7 +1392,7 @@ CurrentSection 3=0
 Splitter.xs=0
 Splitter.ys=0
 TextQuad=4099
-Scale=1.3333333333333333
+Scale=0.66666666666666663
 GridType=Normal
 GridUser=10
 ShapeGroups="Euro","Main","Polarity","Main1","Main11","Electrolytic","GroundArrow","DeMorgan"
@@ -1553,8 +1581,9 @@ PrinterScale=1
 Scale 0=1
 Scale 1=1
 Scale 2=1
-Scale 3=1.3333333333333333
-Px=1660,612
+SB 3=493,300
+Scale 3=0.66666666666666663
+Px=1287,604
 WinBackGround Color=#FFFFFF
 Select Color=#FF0000
 Anchor Color=#000000
@@ -1618,6 +1647,7 @@ Type=Text
 Print=False
 Enable=True
 Name=Models
+SB 0=0,18
 Font=Height=-15,FStyle=0,Color=#000000,Name=Courier New
 Comment Color=#008000
 WinBackGround Color=#FFFFFF
@@ -1647,6 +1677,11 @@ Page=1
 Text=* R10 устанавливает выходную амплитуду. RAMP - сопротивление реостата в омах.
 Text=* 4.959k - значение для амплитуды 15 В. С понижением сопротивления амплитуда уменьшается
 Text=.DEFINE RAMP 4.959k
+Text=
+Text=* Roc2 sets pulse width measured at 50% of V(OUT), at VCC=18 V.
+Text=* 544 ohm gives about 100 us, and 6.447k gives about 1000 us.
+Text=* C5 filters the negative transient at MONO_TRIG on the falling edge of OSC_OUT.
+Text=.DEFINE R_WIDTH 6.447k
 
 [Text Area]
 Section=0
