@@ -1,0 +1,28 @@
+# Local Git metadata
+/.git-data/
+
+# Micro-Cap backups and library indexes
+/microcap/**/*.[bB][aA][kK]_*
+/microcap/**/*.[iI][nN][xX]
+
+# Numeric output and saved simulation runs
+/microcap/**/*.[aAdDhHiIsStT][nN][oO]
+/microcap/**/*.[dD][aAdD][nN][oO]
+/microcap/**/*.[hHiI][dDwW][nN][oO]
+/microcap/**/*.[aAdDhHiIsStT][sS][aA]
+
+# Monte Carlo, worst-case and sensitivity analysis
+/microcap/**/*.[aAdDhHiIsStT][mM][cC]
+/microcap/**/*.[aAdDoOtT][wW][cC]
+/microcap/**/*.[sS][eE][nN]
+/microcap/**/*.[0-9]
+/microcap/**/*.[0-9][0-9]*
+
+# Other generated Micro-Cap files
+/microcap/**/*.[sS][vV][vV]
+/microcap/**/*.[tT][oO][pP]
+/microcap/**/*.[oO][pP][tT]
+/microcap/**/*.[dD][oO][cC]
+/microcap/**/*.[bB][oO][mM]
+/microcap/**/*.[eE][rR][rR]
+/microcap/**/[wW][fF][bB].[bB][iI][nN]
