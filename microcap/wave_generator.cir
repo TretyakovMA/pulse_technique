@@ -7,7 +7,7 @@ Shape Version=11.00
 Screen=1920,1080
 MCAPVersion=12.2.0.5
 Key ID=Demo
-NLCnt=140
+NLCnt=141
 TXCnt=16
 
 [shapedef]
@@ -253,6 +253,7 @@ Name=1N4001
 Definition=Diode
 Shape=Diode
 Mask=4224
+Used=1
 memo=General Purpose Rectifier Vr=50V Io=1A
 Label Offset=18,10,12,12
 PinCnt=2
@@ -516,7 +517,7 @@ Style=8192
 
 [Attr]
 ON=8,25,RESISTANCE
-V=8.334k
+V={R_PERIOD}
 Style=8192
 
 [Attr]
@@ -530,11 +531,11 @@ Pxs=392,504,392,576
 Pxs=136,600,136,648
 
 [Wire]
-Pxs=728,464,768,464
+Pxs=672,464,712,464
 
 [Comp]
 Name=Capacitor
-Px=768,464
+Px=712,464
 
 [Attr]
 ON=12,-37,PART
@@ -551,11 +552,11 @@ ON=0,0,PACKAGE
 V
 
 [Wire]
-Pxs=816,464,816,488
+Pxs=760,464,760,488
 
 [Comp]
 Name=Resistor
-Px=816,488
+Px=760,488
 Rot=1
 
 [Attr]
@@ -573,7 +574,7 @@ ON=0,0,PACKAGE
 V
 
 [Wire]
-Pxs=816,536,816,560
+Pxs=760,536,760,560
 
 [Comp]
 Name=LM311_TI
@@ -854,7 +855,7 @@ Style=8192
 
 [Attr]
 ON=6,28,RESISTANCE
-V={RAMP}
+V={R_AMP}
 Style=8192
 
 [Attr]
@@ -880,7 +881,7 @@ Rot=2
 
 [Attr]
 ON=-29,11,PART
-V=D4
+V=D2
 Style=8192
 
 [Attr]
@@ -1150,35 +1151,7 @@ Pxs=1096,576,1192,576
 Pxs=1000,576,1048,576
 
 [Wire]
-Pxs=920,464,944,464
-
-[Wire]
-Pxs=944,464,1024,464
-
-[Wire]
-Pxs=944,408,944,464
-
-[Comp]
-Name=Capacitor
-Px=944,408
-
-[Attr]
-ON=11,-37,PART
-V=C5
-Style=8192
-
-[Attr]
-ON=10,-24,CAPACITANCE
-V=1n
-Style=8192
-
-[Attr]
-ON=0,0,PACKAGE
-V
-
-[Comp]
-Name=Ground
-Px=992,408
+Pxs=920,464,1024,464
 
 [Wire]
 Pxs=1192,600,1192,648
@@ -1199,10 +1172,10 @@ Pxs=1056,360,1056,456
 Pxs=896,536,896,560
 
 [Wire]
-Pxs=816,464,832,464
+Pxs=760,464,800,464
 
 [Wire]
-Pxs=816,560,896,560
+Pxs=760,560,800,560
 
 [Wire]
 Pxs=2104,536,2104,552
@@ -1253,8 +1226,38 @@ Pxs=1936,408,1984,408
 [Wire]
 Pxs=1936,480,1984,480
 
+[Comp]
+Name=1N4001
+Px=800,488
+Rot=7
+
+[Attr]
+ON=16,16,PART
+V=D1
+Style=8192
+
+[Attr]
+ON=-12,26,MODEL
+V=1N4001
+
+[Attr]
+ON=-12,54,PACKAGE
+V=DO-41
+
+[Wire]
+Pxs=800,464,800,488
+
+[Wire]
+Pxs=800,464,832,464
+
+[Wire]
+Pxs=800,536,800,560
+
+[Wire]
+Pxs=800,560,896,560
+
 [Grid Text]
-Text="Βϋυξδνξι κΰρκΰδ"
+Text=" "
 Px=1816,320
 FStyle=4
 GridSnap=True
@@ -1263,7 +1266,7 @@ JustifyV=Bottom
 CBorder=None
 
 [Grid Text]
-Text="Ζδσωθι μσλόςθβθαπΰςξπ"
+Text=" "
 Px=1040,312
 FStyle=4
 GridSnap=True
@@ -1272,7 +1275,7 @@ JustifyV=Bottom
 CBorder=None
 
 [Grid Text]
-Text="Μσλόςθβθαπΰςξπ"
+Text=""
 Px=240,296
 FStyle=4
 GridSnap=True
@@ -1306,7 +1309,7 @@ CBorder=None
 
 [Grid Text]
 Text="OSC_OUT"
-Px=728,464
+Px=672,464
 GridSnap=True
 JustifyH=Left
 JustifyV=Bottom
@@ -1370,7 +1373,7 @@ CBorder=None
 
 [Grid Text]
 Text="MONO_TRIG"
-Px=944,464
+Px=920,464
 GridSnap=True
 JustifyH=Left
 JustifyV=Bottom
@@ -1581,9 +1584,9 @@ PrinterScale=1
 Scale 0=1
 Scale 1=1
 Scale 2=1
-SB 3=493,300
+SB 3=0,229
 Scale 3=0.66666666666666663
-Px=1287,604
+Px=2045,651
 WinBackGround Color=#FFFFFF
 Select Color=#FF0000
 Anchor Color=#000000
@@ -1632,7 +1635,7 @@ Type=Text
 Print=False
 Enable=True
 Name=Text
-Font=Height=-15,FStyle=0,Color=#000000,Name=Courier New
+Font=Height=-26,FStyle=0,Color=#000000,Name=Courier New
 Comment Color=#008000
 WinBackGround Color=#FFFFFF
 Disabled	Color=#C0C0C0
@@ -1674,14 +1677,18 @@ Search Color=#FFFF00
 [Text Area]
 Section=0
 Page=1
-Text=* R10 σρςΰνΰβλθβΰες βϋυξδνσώ ΰμολθςσδσ. RAMP - ρξοπξςθβλενθε πεξρςΰςΰ β ξμΰυ.
-Text=* 4.959k - ηνΰχενθε δλÿ ΰμολθςσδϋ 15 Β. Ρ οξνθζενθεμ ρξοπξςθβλενθÿ ΰμολθςσδΰ σμενόψΰεςρÿ
-Text=.DEFINE RAMP 4.959k
+Text=* R10   . RAMP -    .
+Text=* 4.959k -    15 .     
+Text=.DEFINE R_AMP 4.959k
 Text=
-Text=* Roc2 sets pulse width measured at 50% of V(OUT), at VCC=18 V.
-Text=* 544 ohm gives about 100 us, and 6.447k gives about 1000 us.
-Text=* C5 filters the negative transient at MONO_TRIG on the falling edge of OSC_OUT.
+Text=* Roc2      50 %  V(OUT)  VCC = 18 . 
+Text=* 544     100 ,  6,447    1000 . 
+Text=* C5      MONO_TRIG    OSC_OUT.
 Text=.DEFINE R_WIDTH 6.447k
+Text=
+Text=* Roc1      V(OUT)  VCC = 18 .
+Text=* 7,563    5 , 9,105    6 .
+Text=.DEFINE R_PERIOD 9.105k
 
 [Text Area]
 Section=0
@@ -2030,7 +2037,7 @@ Seed=0
 
 [Limits]
 Analysis=Transient
-TMax=150m
+TMax=50m
 TStart=0
 TStep=1u
 NPts=0
@@ -2075,10 +2082,10 @@ Plt=1
 AliasID=2
 XExp=T
 YExp=V(OSC_OUT)
-XRng=0.15
+XRng=0.05
 YRng=25
 Options=LINEARX,LINEARY
-Range Grid X=0.03
+Range Grid X=0.01
 Range Grid Y=5
 Enable=DontRun
 CS=Normal
@@ -2131,10 +2138,10 @@ Plt=3
 AliasID=6
 XExp=T
 YExp=V(MONO_OUT)
-XRng=0.15
+XRng=0.05
 YRng=20
 Options=LINEARX,LINEARY
-Range Grid X=0.03
+Range Grid X=0.01
 Range Grid Y=4
 Enable=DontRun
 CS=Normal
@@ -2159,10 +2166,10 @@ Plt=4
 AliasID=9
 XExp=T
 YExp=V(OUT)
-XRng=0.15
+XRng=0.05
 YRng=24,-6
 Options=LINEARX,LINEARY
-Range Grid X=0.03
+Range Grid X=0.01
 Range Grid Y=6
 Enable=Enable
 CS=Normal
