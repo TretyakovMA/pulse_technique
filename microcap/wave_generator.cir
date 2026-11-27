@@ -8,7 +8,7 @@ Screen=1920,1080
 MCAPVersion=12.2.0.5
 Key ID=Demo
 NLCnt=141
-TXCnt=23
+TXCnt=19
 
 [shapedef]
 Name=Bjt.root
@@ -1260,7 +1260,25 @@ Pxs=1016,376,1064,376
 
 [Grid Text]
 Text="Выходной каскад"
-Px=1992,288
+Px=1984,312
+FStyle=4
+GridSnap=True
+JustifyH=Left
+JustifyV=Bottom
+CBorder=None
+
+[Grid Text]
+Text="Дифференцирующая цепь"
+Px=712,304
+FStyle=4
+GridSnap=True
+JustifyH=Left
+JustifyV=Bottom
+CBorder=None
+
+[Grid Text]
+Text="Ждущий мультивибратор"
+Px=1240,288
 FStyle=4
 GridSnap=True
 JustifyH=Left
@@ -1269,34 +1287,7 @@ CBorder=None
 
 [Grid Text]
 Text="Мультивибратор"
-Px=248,296
-FStyle=4
-GridSnap=True
-JustifyH=Left
-JustifyV=Bottom
-CBorder=None
-
-[Grid Text]
-Text=" "
-Px=1968,320
-FStyle=4
-GridSnap=True
-JustifyH=Left
-JustifyV=Bottom
-CBorder=None
-
-[Grid Text]
-Text=" "
-Px=1272,312
-FStyle=4
-GridSnap=True
-JustifyH=Left
-JustifyV=Bottom
-CBorder=None
-
-[Grid Text]
-Text=""
-Px=248,336
+Px=232,288
 FStyle=4
 GridSnap=True
 JustifyH=Left
@@ -1423,33 +1414,6 @@ JustifyH=Left
 JustifyV=Bottom
 CBorder=None
 
-[Grid Text]
-Text="Ждущий мультивибратор"
-Px=1192,280
-FStyle=4
-GridSnap=True
-JustifyH=Left
-JustifyV=Bottom
-CBorder=None
-
-[Grid Text]
-Text=""
-Px=1160,320
-FStyle=4
-GridSnap=True
-JustifyH=Left
-JustifyV=Bottom
-CBorder=None
-
-[Grid Text]
-Text="Дифференцирующая цепь"
-Px=696,288
-FStyle=4
-GridSnap=True
-JustifyH=Left
-JustifyV=Bottom
-CBorder=None
-
 [Schematic]
 CurrentSection 0=0
 CurrentSection 1=0
@@ -1458,7 +1422,7 @@ CurrentSection 3=0
 Splitter.xs=0
 Splitter.ys=0
 TextQuad=4099
-Scale=1
+Scale=0.66666666666666663
 GridType=Normal
 GridUser=10
 ShapeGroups="Euro","Main","Polarity","Main1","Main11","Electrolytic","GroundArrow","DeMorgan"
@@ -1647,8 +1611,9 @@ PrinterScale=1
 Scale 0=1
 Scale 1=1
 Scale 2=1
-Scale 3=1
-Px=1664,114
+SB 3=0,237
+Scale 3=0.66666666666666663
+Px=600,629
 WinBackGround Color=#FFFFFF
 Select Color=#FF0000
 Anchor Color=#000000
@@ -1738,17 +1703,17 @@ Search Color=#FFFF00
 [Text Area]
 Section=0
 Page=1
-Text=* R10   . RAMP -    .
-Text=* 4.959k -    15 .     
+Text=* R10 устанавливает амплитуду выходного сигнала
+Text=* 4.959k - амплитуда 15 В. При снижении сопротивления амплитуда падает
 Text=.DEFINE R_AMP 4.959k
 Text=
-Text=* Roc2      50 %  V(OUT)  VCC = 18 .
-Text=* 544     100 ,  6,447    1000 .
-Text=* C5      MONO_TRIG    OSC_OUT.
+Text=* Roc2 устанавливает ширину импульса на уровне 50 % от V(OUT) при VCC = 18 В.
+Text=* 544 Ом обеспечивает длительность около 100 мкс, а 6,447 кОм — около 1000 мкс.
+Text=* C5 фильтрует отрицательный переходный процесс на MONO_TRIG по спадающему фронту OSC_OUT.
 Text=.DEFINE R_WIDTH 6.447k
 Text=
-Text=* Roc1      V(OUT)  VCC = 18 .
-Text=* 7,563    5 , 9,105    6 .
+Text=* Roc1 устанавливает период между нарастающими фронтами V(OUT) при VCC=18 В.
+Text=* 7,563 кОм дает около 5 мс, 9,105 кОм — около 6 мс.
 Text=.DEFINE R_PERIOD 9.105k
 
 [Text Area]
@@ -1756,8 +1721,8 @@ Section=0
 Page=2
 Text=* Schematic File
 Text=* Transient startup: offset the voltage across C1 from its 9 V bias point.
-Text=.IC V(OSC_C1)=8.99
-Text=.OPTIONS METHOD=GEAR
+Text=*.IC V(OSC_C1)=8.99
+Text=*.OPTIONS METHOD=GEAR
 Text=*
 Text=* Syntax:
 Text=* .MODEL <model name> [AKO:<reference model name>] <ModelType>
@@ -1897,7 +1862,7 @@ Cursor Select Color Primary=#C0C0C0
 Cursor Select Color Secondary=#FF0000
 Data Point Labels Color Fore=Height=-15,FStyle=0,Color=#000000,Name=Arial
 Data Point Labels Color Back=#FFFF00
-OperPoint=True
+OperPoint=False
 OperPointOnly=False
 AutoScaleRanges=True
 FixedTimeStep=False
@@ -1911,7 +1876,7 @@ FFT_IncludeDCHarmonic=False
 FFT_AutoScale_Harmonics="10"
 PrinterAutoTile=No
 PrinterBlackBorder=No
-MonMaxShow=10
+MonMaxShow=11
 MonPageWidth=66
 MonPlotWidth=21
 MonExprXWidth=142
@@ -2115,13 +2080,13 @@ Analysis=Transient
 Plt=2
 AliasID=1
 XExp=T
-YExp=V(DIFF_OUT)
+YExp=V(1)
 XRng=0.05
-YRng=16,-4
+YRng=13.5,6
 Options=LINEARX,LINEARY
 Range Grid X=0.01
-Range Grid Y=4
-Enable=Enable
+Range Grid Y=1.5
+Enable=DontRun
 CS=Normal
 Line Color=#0000FF
 Text Color=#0000FF
@@ -2140,14 +2105,15 @@ NOFmtY=3E
 
 [WaveForm]
 Analysis=Transient
-AliasID=10
+Plt=2
+AliasID=11
 XExp=T
-YExp=V(OSC_C1)
-XRng=0.15
-YRng=24,-6
+YExp=V(DIFF_OUT)
+XRng=0.05
+YRng=16,-4
 Options=LINEARX,LINEARY
-Range Grid X=0.03
-Range Grid Y=6
+Range Grid X=0.01
+Range Grid Y=4
 Enable=DontRun
 Line Color=#FF0000
 Text Color=#FF0000
@@ -2166,14 +2132,42 @@ NOFmtY=3E
 [WaveForm]
 Analysis=Transient
 Plt=1
+AliasID=10
+XExp=T
+YExp=V(OSC_C1)
+XRng=0.05
+YRng=24,-6
+Options=LINEARX,LINEARY
+Range Grid X=0.01
+Range Grid Y=6
+Enable=Enable
+CS=Normal
+Line Color=#0000FF
+Text Color=#FF0000
+Rainbow=False
+LWdth=3
+VFmtX=3
+VFmtY=3
+ScaleFactorX="None"
+ScaleFactorY="None"
+ScaleUnitsX="Auto"
+ScaleUnitsY="Auto"
+SFmtX=2
+SFmtY=2
+NOFmtX=3E
+NOFmtY=3E
+
+[WaveForm]
+Analysis=Transient
+Plt=1
 AliasID=2
 XExp=T
 YExp=V(OSC_OUT)
 XRng=0.05
-YRng=25
+YRng=24,-6
 Options=LINEARX,LINEARY
 Range Grid X=0.01
-Range Grid Y=5
+Range Grid Y=6
 Enable=Enable
 CS=Normal
 Line Color=#FF0000
