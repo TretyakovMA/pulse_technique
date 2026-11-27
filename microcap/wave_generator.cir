@@ -8,7 +8,7 @@ Screen=1920,1080
 MCAPVersion=12.2.0.5
 Key ID=Demo
 NLCnt=141
-TXCnt=16
+TXCnt=23
 
 [shapedef]
 Name=Bjt.root
@@ -531,11 +531,11 @@ Pxs=392,504,392,576
 Pxs=136,600,136,648
 
 [Wire]
-Pxs=672,464,712,464
+Pxs=688,368,728,368
 
 [Comp]
 Name=Capacitor
-Px=712,464
+Px=728,368
 
 [Attr]
 ON=12,-37,PART
@@ -552,11 +552,11 @@ ON=0,0,PACKAGE
 V
 
 [Wire]
-Pxs=760,464,760,488
+Pxs=776,368,776,392
 
 [Comp]
 Name=Resistor
-Px=760,488
+Px=776,392
 Rot=1
 
 [Attr]
@@ -574,11 +574,11 @@ ON=0,0,PACKAGE
 V
 
 [Wire]
-Pxs=760,536,760,560
+Pxs=776,440,776,464
 
 [Comp]
 Name=LM311_TI
-Px=1040,472
+Px=1272,384
 
 [Attr]
 ON=26,-12,PART
@@ -594,17 +594,17 @@ ON=33,27,PACKAGE
 V=DIP8
 
 [Wire]
-Pxs=1096,488,1192,488
+Pxs=1328,400,1424,400
 
 [Wire]
-Pxs=896,464,920,464
+Pxs=1128,376,1152,376
 
 [Wire]
-Pxs=896,464,896,488
+Pxs=1128,376,1128,400
 
 [Comp]
 Name=Resistor
-Px=896,488
+Px=1128,400
 Rot=1
 
 [Attr]
@@ -622,11 +622,11 @@ ON=0,0,PACKAGE
 V
 
 [Wire]
-Pxs=1000,512,1024,512
+Pxs=1232,424,1256,424
 
 [Comp]
 Name=Capacitor
-Px=952,512
+Px=1184,424
 
 [Attr]
 ON=8,-35,PART
@@ -644,7 +644,7 @@ V
 
 [Comp]
 Name=1N4001
-Px=1096,576
+Px=1328,488
 Rot=2
 
 [Attr]
@@ -662,7 +662,7 @@ V=DO-41
 
 [Comp]
 Name=Resistor
-Px=1048,600
+Px=1280,512
 
 [Attr]
 ON=11,6,PART
@@ -679,16 +679,16 @@ ON=0,0,PACKAGE
 V
 
 [Wire]
-Pxs=1056,360,1192,360
+Pxs=1288,328,1424,328
 
 [Wire]
-Pxs=1192,360,1192,400
+Pxs=1424,328,1424,352
 
 [Comp]
 Name=Resistor
-Px=1192,400
+Px=1424,352
 Rot=1
-COff=8,1200,411,37,-2
+COff=8,1432,363,37,-2
 
 [Attr]
 ON=8,11,PART
@@ -705,10 +705,7 @@ ON=0,0,PACKAGE
 V
 
 [Wire]
-Pxs=1192,448,1192,488
-
-[Wire]
-Pxs=1192,488,1264,488
+Pxs=1424,400,1496,400
 
 [Wire]
 Pxs=432,504,472,504
@@ -736,7 +733,7 @@ Pxs=136,352,136,424
 
 [Comp]
 Name=PNP
-Px=1984,480
+Px=2136,480
 
 [Attr]
 ON=36,-6,PART
@@ -757,10 +754,10 @@ V=TO-92
 
 [Comp]
 Name=NPN
-Px=1984,408
-COff=8,1984,408,83,-46
-COff=8,2008,384,32,-53
-COff=8,2008,432,92,-35
+Px=2136,408
+COff=8,2136,408,83,-46
+COff=8,2160,384,32,-53
+COff=8,2160,432,92,-35
 
 [Attr]
 ON=38,-7,PART
@@ -776,17 +773,17 @@ ON=0,0,PACKAGE
 V=TO-92
 
 [Wire]
-Pxs=1936,408,1936,448
+Pxs=2088,408,2088,448
 
 [Wire]
-Pxs=2008,432,2008,448
+Pxs=2160,432,2160,448
 
 [Wire]
-Pxs=2008,504,2008,552
+Pxs=2160,504,2160,552
 
 [Comp]
 Name=Resistor
-Px=2104,488
+Px=2256,488
 Rot=1
 
 [Attr]
@@ -805,7 +802,7 @@ V
 
 [Comp]
 Name=Capacitor
-Px=2160,488
+Px=2312,488
 Rot=1
 
 [Attr]
@@ -823,29 +820,29 @@ ON=0,0,PACKAGE
 V
 
 [Wire]
-Pxs=2008,552,2104,552
+Pxs=2160,552,2256,552
 
 [Wire]
-Pxs=2104,448,2104,488
+Pxs=2256,448,2256,488
 
 [Wire]
-Pxs=2008,448,2104,448
+Pxs=2160,448,2256,448
 
 [Wire]
-Pxs=2008,448,2008,456
+Pxs=2160,448,2160,456
 
 [Wire]
-Pxs=2160,448,2160,488
+Pxs=2312,448,2312,488
 
 [Wire]
-Pxs=2160,536,2160,552
+Pxs=2312,536,2312,552
 
 [Wire]
-Pxs=1936,448,1936,480
+Pxs=2088,448,2088,480
 
 [Comp]
 Name=Resistor
-Px=1912,480
+Px=2064,480
 Rot=1
 
 [Attr]
@@ -863,20 +860,20 @@ ON=0,0,PACKAGE
 V
 
 [Wire]
-Pxs=1912,448,1912,480
+Pxs=2064,448,2064,480
 
 [Wire]
-Pxs=1912,448,1936,448
+Pxs=2064,448,2088,448
 
 [Wire]
-Pxs=1912,528,1912,552
+Pxs=2064,528,2064,552
 
 [Wire]
-Pxs=1912,552,2008,552
+Pxs=2064,552,2160,552
 
 [Comp]
 Name=1N4001
-Px=880,464
+Px=1112,376
 Rot=2
 
 [Attr]
@@ -894,10 +891,10 @@ V=DO-41
 
 [Comp]
 Name=NPN
-Px=1752,496
-COff=8,1776,472,32,-53
-COff=8,1776,520,92,-35
-COff=23,1752,507,83,-46
+Px=1904,496
+COff=8,1928,472,32,-53
+COff=8,1928,520,92,-35
+COff=23,1904,507,83,-46
 
 [Attr]
 ON=37,-8,PART
@@ -914,10 +911,10 @@ V=TO-92
 
 [Comp]
 Name=NPN
-Px=1672,496
-COff=8,1696,472,32,-53
-COff=8,1696,520,92,-35
-COff=23,1672,507,83,-46
+Px=1824,496
+COff=8,1848,472,32,-53
+COff=8,1848,520,92,-35
+COff=23,1824,507,83,-46
 
 [Attr]
 ON=36,-9,PART
@@ -933,32 +930,32 @@ ON=0,0,PACKAGE
 V=TO-92
 
 [Wire]
-Pxs=1776,552,1848,552
+Pxs=1928,552,2000,552
 
 [Wire]
-Pxs=1776,520,1776,552
+Pxs=1928,520,1928,552
 
 [Wire]
-Pxs=1696,552,1776,552
+Pxs=1848,552,1928,552
 
 [Wire]
-Pxs=1696,520,1696,552
+Pxs=1848,520,1848,552
 
 [Wire]
-Pxs=1736,496,1752,496
+Pxs=1888,496,1904,496
 
 [Wire]
-Pxs=1696,472,1736,472
+Pxs=1848,472,1888,472
 
 [Wire]
-Pxs=1736,472,1736,496
+Pxs=1888,472,1888,496
 
 [Wire]
-Pxs=1656,496,1672,496
+Pxs=1808,496,1824,496
 
 [Comp]
 Name=Resistor
-Px=1656,496
+Px=1808,496
 Rot=2
 
 [Attr]
@@ -976,11 +973,11 @@ ON=0,0,PACKAGE
 V
 
 [Wire]
-Pxs=1504,496,1608,496
+Pxs=1656,496,1760,496
 
 [Comp]
 Name=Resistor
-Px=1776,392
+Px=1928,392
 Rot=1
 
 [Attr]
@@ -999,7 +996,7 @@ V
 
 [Comp]
 Name=Resistor
-Px=1696,392
+Px=1848,392
 Rot=1
 
 [Attr]
@@ -1017,31 +1014,31 @@ ON=0,0,PACKAGE
 V
 
 [Wire]
-Pxs=1696,440,1696,472
+Pxs=1848,440,1848,472
 
 [Wire]
-Pxs=1696,360,1776,360
+Pxs=1848,360,1928,360
 
 [Wire]
-Pxs=1696,360,1696,392
+Pxs=1848,360,1848,392
 
 [Wire]
-Pxs=2008,360,2008,384
+Pxs=2160,360,2160,384
 
 [Wire]
-Pxs=1776,360,1776,392
+Pxs=1928,360,1928,392
 
 [Wire]
-Pxs=1776,360,2008,360
+Pxs=1928,360,2160,360
 
 [Wire]
-Pxs=1776,440,1776,448
+Pxs=1928,440,1928,448
 
 [Wire]
-Pxs=1776,448,1848,448
+Pxs=1928,448,2000,448
 
 [Wire]
-Pxs=1776,448,1776,472
+Pxs=1928,448,1928,472
 
 [Comp]
 Name=Ground
@@ -1084,22 +1081,22 @@ Pxs=376,576,392,576
 
 [Comp]
 Name=Ground
-Px=952,512
+Px=1184,424
 Rot=2
 
 [Comp]
 Name=Ground
-Px=1056,520
+Px=1288,432
 Rot=1
 
 [Comp]
 Name=Ground
-Px=896,560
+Px=1128,472
 Rot=1
 
 [Comp]
 Name=Resistor
-Px=1048,648
+Px=1280,560
 
 [Attr]
 ON=13,7,PART
@@ -1116,82 +1113,82 @@ ON=0,0,PACKAGE
 V
 
 [Wire]
-Pxs=1096,512,1096,520
+Pxs=1328,424,1328,432
 
 [Wire]
-Pxs=1056,520,1096,520
+Pxs=1288,432,1328,432
 
 [Wire]
-Pxs=1096,648,1192,648
+Pxs=1328,560,1424,560
 
 [Wire]
-Pxs=1192,488,1192,576
+Pxs=1424,400,1424,488
 
 [Wire]
-Pxs=920,464,920,648
+Pxs=1152,376,1152,560
 
 [Wire]
-Pxs=920,648,1048,648
+Pxs=1152,560,1280,560
 
 [Wire]
-Pxs=1000,600,1048,600
+Pxs=1232,512,1280,512
 
 [Comp]
 Name=Ground
-Px=2008,552
+Px=2160,552
 Rot=1
 
 [Wire]
-Pxs=1096,600,1192,600
+Pxs=1328,512,1424,512
 
 [Wire]
-Pxs=1096,576,1192,576
+Pxs=1328,488,1424,488
 
 [Wire]
-Pxs=1000,576,1048,576
+Pxs=1232,488,1280,488
 
 [Wire]
-Pxs=920,464,1024,464
+Pxs=1152,376,1256,376
 
 [Wire]
-Pxs=1192,600,1192,648
+Pxs=1424,512,1424,560
 
 [Wire]
-Pxs=1192,576,1192,600
+Pxs=1424,488,1424,512
 
 [Wire]
-Pxs=1000,512,1000,576
+Pxs=1232,424,1232,488
 
 [Wire]
-Pxs=1000,576,1000,600
+Pxs=1232,488,1232,512
 
 [Wire]
-Pxs=1056,360,1056,456
+Pxs=1288,328,1288,368
 
 [Wire]
-Pxs=896,536,896,560
+Pxs=1128,448,1128,472
 
 [Wire]
-Pxs=760,464,800,464
+Pxs=776,368,816,368
 
 [Wire]
-Pxs=760,560,800,560
+Pxs=776,464,816,464
 
 [Wire]
-Pxs=2104,536,2104,552
+Pxs=2256,536,2256,552
 
 [Wire]
-Pxs=2104,552,2160,552
+Pxs=2256,552,2312,552
 
 [Wire]
-Pxs=2104,448,2160,448
+Pxs=2256,448,2312,448
 
 [Wire]
-Pxs=880,464,896,464
+Pxs=1112,376,1128,376
 
 [Comp]
 Name=Capacitor
-Px=1848,480
+Px=2000,480
 Rot=1
 
 [Attr]
@@ -1209,26 +1206,26 @@ ON=0,0,PACKAGE
 V
 
 [Wire]
-Pxs=1848,448,1848,480
+Pxs=2000,448,2000,480
 
 [Wire]
-Pxs=1848,448,1912,448
+Pxs=2000,448,2064,448
 
 [Wire]
-Pxs=1848,528,1848,552
+Pxs=2000,528,2000,552
 
 [Wire]
-Pxs=1848,552,1912,552
+Pxs=2000,552,2064,552
 
 [Wire]
-Pxs=1936,408,1984,408
+Pxs=2088,408,2136,408
 
 [Wire]
-Pxs=1936,480,1984,480
+Pxs=2088,480,2136,480
 
 [Comp]
 Name=1N4001
-Px=800,488
+Px=816,392
 Rot=7
 
 [Attr]
@@ -1245,20 +1242,43 @@ ON=-12,54,PACKAGE
 V=DO-41
 
 [Wire]
-Pxs=800,464,800,488
+Pxs=816,368,816,392
 
 [Wire]
-Pxs=800,464,832,464
+Pxs=816,368,848,368
 
 [Wire]
-Pxs=800,536,800,560
+Pxs=816,440,816,464
+
+[Comp]
+Name=Ground
+Px=816,464
+Rot=1
 
 [Wire]
-Pxs=800,560,896,560
+Pxs=1016,376,1064,376
+
+[Grid Text]
+Text="Âûõîäíîé êàñêàä"
+Px=1992,288
+FStyle=4
+GridSnap=True
+JustifyH=Left
+JustifyV=Bottom
+CBorder=None
+
+[Grid Text]
+Text="Ìóëüòèâèáðàòîð"
+Px=248,296
+FStyle=4
+GridSnap=True
+JustifyH=Left
+JustifyV=Bottom
+CBorder=None
 
 [Grid Text]
 Text="˜˜˜˜˜˜˜˜ ˜˜˜˜˜˜"
-Px=1816,320
+Px=1968,320
 FStyle=4
 GridSnap=True
 JustifyH=Left
@@ -1267,7 +1287,7 @@ CBorder=None
 
 [Grid Text]
 Text="˜˜˜˜˜˜ ˜˜˜˜˜˜˜˜˜˜˜˜˜˜"
-Px=1040,312
+Px=1272,312
 FStyle=4
 GridSnap=True
 JustifyH=Left
@@ -1276,7 +1296,7 @@ CBorder=None
 
 [Grid Text]
 Text="˜˜˜˜˜˜˜˜˜˜˜˜˜˜"
-Px=240,296
+Px=248,336
 FStyle=4
 GridSnap=True
 JustifyH=Left
@@ -1309,7 +1329,23 @@ CBorder=None
 
 [Grid Text]
 Text="OSC_OUT"
-Px=672,464
+Px=688,368
+GridSnap=True
+JustifyH=Left
+JustifyV=Bottom
+CBorder=None
+
+[Grid Text]
+Text="DIFF_OUT"
+Px=848,368
+GridSnap=True
+JustifyH=Left
+JustifyV=Bottom
+CBorder=None
+
+[Grid Text]
+Text="DIFF_OUT"
+Px=1016,376
 GridSnap=True
 JustifyH=Left
 JustifyV=Bottom
@@ -1317,7 +1353,7 @@ CBorder=None
 
 [Grid Text]
 Text="VCC"
-Px=1192,360
+Px=1424,328
 GridSnap=True
 JustifyH=Left
 JustifyV=Bottom
@@ -1325,7 +1361,7 @@ CBorder=None
 
 [Grid Text]
 Text="MONO_C3"
-Px=1000,576
+Px=1232,488
 GridSnap=True
 JustifyH=Left
 JustifyV=Bottom
@@ -1333,7 +1369,7 @@ CBorder=None
 
 [Grid Text]
 Text="OUT"
-Px=2104,448
+Px=2256,448
 GridSnap=True
 JustifyH=Left
 JustifyV=Bottom
@@ -1341,7 +1377,7 @@ CBorder=None
 
 [Grid Text]
 Text="VCC"
-Px=2008,360
+Px=2160,360
 GridSnap=True
 JustifyH=Left
 JustifyV=Bottom
@@ -1349,7 +1385,7 @@ CBorder=None
 
 [Grid Text]
 Text="MONO_OUT"
-Px=1264,488
+Px=1496,400
 GridSnap=True
 JustifyH=Left
 JustifyV=Bottom
@@ -1357,7 +1393,7 @@ CBorder=None
 
 [Grid Text]
 Text="MONO_OUT"
-Px=1504,496
+Px=1656,496
 GridSnap=True
 JustifyH=Left
 JustifyV=Bottom
@@ -1373,7 +1409,7 @@ CBorder=None
 
 [Grid Text]
 Text="MONO_TRIG"
-Px=920,464
+Px=1152,376
 GridSnap=True
 JustifyH=Left
 JustifyV=Bottom
@@ -1381,7 +1417,34 @@ CBorder=None
 
 [Grid Text]
 Text="DRV_BASE"
-Px=1776,448
+Px=1928,448
+GridSnap=True
+JustifyH=Left
+JustifyV=Bottom
+CBorder=None
+
+[Grid Text]
+Text="Æäóùèé ìóëüòèâèáðàòîð"
+Px=1192,280
+FStyle=4
+GridSnap=True
+JustifyH=Left
+JustifyV=Bottom
+CBorder=None
+
+[Grid Text]
+Text="˜˜˜˜˜˜˜˜˜˜˜˜˜˜"
+Px=1160,320
+FStyle=4
+GridSnap=True
+JustifyH=Left
+JustifyV=Bottom
+CBorder=None
+
+[Grid Text]
+Text="Äèôôåðåíöèðóþùàÿ öåïü"
+Px=696,288
+FStyle=4
 GridSnap=True
 JustifyH=Left
 JustifyV=Bottom
@@ -1395,7 +1458,7 @@ CurrentSection 3=0
 Splitter.xs=0
 Splitter.ys=0
 TextQuad=4099
-Scale=0.66666666666666663
+Scale=1
 GridType=Normal
 GridUser=10
 ShapeGroups="Euro","Main","Polarity","Main1","Main11","Electrolytic","GroundArrow","DeMorgan"
@@ -1568,7 +1631,7 @@ Enable=True
 CurrentPage 0=0
 CurrentPage 1=0
 CurrentPage 2=0
-CurrentPage 3=1
+CurrentPage 3=0
 TabSize 0=425
 TabSize 1=425
 TabSize 2=425
@@ -1584,9 +1647,8 @@ PrinterScale=1
 Scale 0=1
 Scale 1=1
 Scale 2=1
-SB 3=0,229
-Scale 3=0.66666666666666663
-Px=2045,651
+Scale 3=1
+Px=1664,114
 WinBackGround Color=#FFFFFF
 Select Color=#FF0000
 Anchor Color=#000000
@@ -1650,7 +1712,6 @@ Type=Text
 Print=False
 Enable=True
 Name=Models
-SB 0=0,18
 Font=Height=-15,FStyle=0,Color=#000000,Name=Courier New
 Comment Color=#008000
 WinBackGround Color=#FFFFFF
@@ -1681,8 +1742,8 @@ Text=* R10 ˜˜˜˜˜˜˜˜˜˜˜˜˜ ˜˜˜˜˜˜˜˜ ˜˜˜˜˜˜˜˜˜. RAMP - ˜˜˜˜˜˜˜˜˜˜˜˜˜ ˜˜˜˜˜˜˜˜ ˜ ˜˜˜
 Text=* 4.959k - ˜˜˜˜˜˜˜˜ ˜˜˜ ˜˜˜˜˜˜˜˜˜ 15 ˜. ˜ ˜˜˜˜˜˜˜˜˜˜ ˜˜˜˜˜˜˜˜˜˜˜˜˜ ˜˜˜˜˜˜˜˜˜ ˜˜˜˜˜˜˜˜˜˜˜
 Text=.DEFINE R_AMP 4.959k
 Text=
-Text=* Roc2 ˜˜˜˜˜˜˜˜˜˜˜˜˜ ˜˜˜˜˜˜ ˜˜˜˜˜˜˜˜ ˜˜ ˜˜˜˜˜˜ 50 % ˜˜ V(OUT) ˜˜˜ VCC = 18 ˜. 
-Text=* 544 ˜˜ ˜˜˜˜˜˜˜˜˜˜˜˜ ˜˜˜˜˜˜˜˜˜˜˜˜ ˜˜˜˜˜ 100 ˜˜˜, ˜ 6,447 ˜˜˜ ˜ ˜˜˜˜˜ 1000 ˜˜˜. 
+Text=* Roc2 ˜˜˜˜˜˜˜˜˜˜˜˜˜ ˜˜˜˜˜˜ ˜˜˜˜˜˜˜˜ ˜˜ ˜˜˜˜˜˜ 50 % ˜˜ V(OUT) ˜˜˜ VCC = 18 ˜.
+Text=* 544 ˜˜ ˜˜˜˜˜˜˜˜˜˜˜˜ ˜˜˜˜˜˜˜˜˜˜˜˜ ˜˜˜˜˜ 100 ˜˜˜, ˜ 6,447 ˜˜˜ ˜ ˜˜˜˜˜ 1000 ˜˜˜.
 Text=* C5 ˜˜˜˜˜˜˜˜˜ ˜˜˜˜˜˜˜˜˜˜˜˜˜ ˜˜˜˜˜˜˜˜˜˜ ˜˜˜˜˜˜˜ ˜˜ MONO_TRIG ˜˜ ˜˜˜˜˜˜˜˜˜˜ ˜˜˜˜˜˜ OSC_OUT.
 Text=.DEFINE R_WIDTH 6.447k
 Text=
@@ -1850,7 +1911,7 @@ FFT_IncludeDCHarmonic=False
 FFT_AutoScale_Harmonics="10"
 PrinterAutoTile=No
 PrinterBlackBorder=No
-MonMaxShow=9
+MonMaxShow=10
 MonPageWidth=66
 MonPlotWidth=21
 MonExprXWidth=142
@@ -2022,7 +2083,7 @@ Weight=3
 EndPoint=ArrowF
 BeginPoint=ArrowF
 CBorder=#000000
-w=0
+w=2
 AliasID1=9
 Pos=0.073844811244857256,8.4193548387096762,0.073844999634119501,8.4193548387096762
 
@@ -2051,7 +2112,35 @@ IgnoreExprErrors=False
 
 [WaveForm]
 Analysis=Transient
+Plt=2
 AliasID=1
+XExp=T
+YExp=V(DIFF_OUT)
+XRng=0.05
+YRng=16,-4
+Options=LINEARX,LINEARY
+Range Grid X=0.01
+Range Grid Y=4
+Enable=Enable
+CS=Normal
+Line Color=#0000FF
+Text Color=#0000FF
+Rainbow=False
+LWdth=3
+VFmtX=3
+VFmtY=3
+ScaleFactorX="None"
+ScaleFactorY="None"
+ScaleUnitsX="Auto"
+ScaleUnitsY="Auto"
+SFmtX=2
+SFmtY=2
+NOFmtX=3E
+NOFmtY=3E
+
+[WaveForm]
+Analysis=Transient
+AliasID=10
 XExp=T
 YExp=V(OSC_C1)
 XRng=0.15
@@ -2060,11 +2149,9 @@ Options=LINEARX,LINEARY
 Range Grid X=0.03
 Range Grid Y=6
 Enable=DontRun
-CS=Normal
-Line Color=#0000FF
-Text Color=#0000FF
+Line Color=#FF0000
+Text Color=#FF0000
 Rainbow=False
-LWdth=3
 VFmtX=3
 VFmtY=3
 ScaleFactorX="None"
@@ -2087,7 +2174,7 @@ YRng=25
 Options=LINEARX,LINEARY
 Range Grid X=0.01
 Range Grid Y=5
-Enable=DontRun
+Enable=Enable
 CS=Normal
 Line Color=#FF0000
 Text Color=#FF0000
@@ -2171,7 +2258,7 @@ YRng=24,-6
 Options=LINEARX,LINEARY
 Range Grid X=0.01
 Range Grid Y=6
-Enable=Enable
+Enable=Hide
 CS=Normal
 Line Color=#FF00FF
 Text Color=#FF00FF
